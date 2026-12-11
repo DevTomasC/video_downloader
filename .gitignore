@@ -1,0 +1,9 @@
+build/
+dist/
+installer/
+*.spec
+ffmpeg.exe
+ffprobe.exe
+ffmpeg.zip
+ffmpeg_temp/
+__pycache__/
