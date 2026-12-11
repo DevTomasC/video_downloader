@@ -2,15 +2,7 @@
 
 Aplicativo de desktop para Windows que baixa **vídeo (MP4)** ou **áudio (MP3)** a partir de um link, com uma interface em estilo terminal.
 
-```
-video-dl ~ » cole seu texto aqui▌                  [colar]    0 ↵
-
-formato  [ vídeo · mp4 | áudio · mp3 ]    salvar em  C:\Users\voce\Downloads
-
-[ baixar ↵ ]
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-baixando 42%  ·  3.2 MB/s  ·  faltam 12s
-```
+![Video Downloader](docs/screenshot.png)
 
 ## Como usar
 
@@ -45,6 +37,7 @@ Para baixar MP3 e juntar vídeo+áudio é preciso ter `ffmpeg.exe` e `ffprobe.ex
 ## Estrutura do projeto
 
 ```
+docs/screenshot.png         Imagem usada neste README
 main.py                     Ponto de entrada
 build.bat                   Gera o .exe com PyInstaller
 requirements.txt            Dependências de execução

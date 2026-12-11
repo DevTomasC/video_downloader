@@ -76,6 +76,8 @@ class MainWindow(ctk.CTk):
             row=3, column=0, sticky="ew", padx=20, pady=(16, 0))
         self._build_progress(terminal).grid(
             row=4, column=0, sticky="ew", padx=20, pady=(14, 0))
+        # Escondida só depois de posicionada; antes, o grid() a mostraria de novo.
+        self._progress_frame.grid_remove()
 
         self._log = ctk.CTkTextbox(
             terminal, fg_color=theme.TERMINAL_BG, font=theme.FONT_SMALL,
@@ -184,7 +186,6 @@ class MainWindow(ctk.CTk):
             self._progress_frame, text="", font=theme.FONT_SMALL,
             text_color=theme.MUTED, anchor="w")
         self._progress_label.grid(row=1, column=0, sticky="w", pady=(4, 0))
-        self._progress_frame.grid_remove()
         return self._progress_frame
 
     @staticmethod
